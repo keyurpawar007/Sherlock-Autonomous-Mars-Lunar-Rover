@@ -1,0 +1,4 @@
+wheel,x_mm,y_mm,rolling_diameter_mm,ccw_sign,nominal_diameter_mm,pivot_to_wheel_y_mm,pivot_y_mm
+FL,600,375,,,300,10,365
+FR,600,-375,,,300,-10,-365
+RR,-600,-375,,,300,-10,-365

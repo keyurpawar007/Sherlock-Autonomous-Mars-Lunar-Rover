@@ -1,0 +1,3 @@
+SHERLOCK RADO Phase 4.1 20261230T073304_217213Z
+Diagnostic incomplete: can0 absent. Available interfaces: eth0, eth1, lo
+Capture did not start. IDs, rates, current bus state and RX counters unmeasured. Run on the Jetson with can0.
